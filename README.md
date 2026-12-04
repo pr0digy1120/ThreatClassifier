@@ -18,7 +18,7 @@ The full analysis is in [ThreatIdentifier.ipynb](ThreatIdentifier.ipynb).
 
 Examining the original dataset revealed the following statistics:
 
-
+![alt text](images/threat_distribution.png)
 
 I combined the implicit and explicit threat labels together. As we are primarily concerned with threat detection, whether the threat is explicit or implicit doesn't matter. Threats account for approximately 57% of the stratified test set. 
 
